@@ -1,0 +1,49 @@
+#display {
+  position: relative;
+  min-height: 859px;
+  width: 647px;
+  border: 3px solid;
+  margin-top: 30px;
+  /*background: url('assets/vitaminwater.jpg') no-repeat;*/
+  /* background: url('assets/vitaminwater-light.jpg') no-repeat; */
+}
+
+h1 {
+  margin: 10px;
+  margin-top: 250px;
+  padding: 0;
+  text-align: center;
+}
+
+#results {
+  margin-top: 20px;
+  border: 3px solid;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#colorBlock {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid;
+  vertical-align: middle;
+}
+
+#worstPixelShower {
+  position: absolute;
+  outline-offset: 2px;
+  outline: solid 1px red;
+  box-shadow: 0 0 0 2px white;
+  width: 20px;
+  height: 20px;
+}
+
+button {
+  background-color: #ffffff;
+  padding: 4px 24px;
+  border: 1px solid;
+  border-radius: 5px;
+  font-size: 1rem;
+  margin-top: 10px;
+}
